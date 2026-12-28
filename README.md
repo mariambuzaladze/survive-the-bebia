@@ -2,7 +2,7 @@
 
 A first-person summer at bebia's house in a Georgian village. **Day 1 is playable from arrival to bedtime.** Godot 4.8, GDScript, Compatibility renderer.
 
-**Play it in the browser: https://mariambuzaladze.github.io/survive-the-bebia/** (computer with keyboard and mouse; about 120 MB to load)
+**Play it in the browser: https://mariambuzaladze.github.io/survive-the-bebia/** (computer with keyboard and mouse; about 76 MB to download)
 
 You are a student from Tbilisi, back at your grandmother's for the summer. Eat, run an errand, answer the neighbours' questions and try to find a phone signal, while bebia worries about food and sweaters.
 
