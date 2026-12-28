@@ -1,0 +1,460 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_oo0fn"]
+[ext_resource type="Script" path="res://scripts/ui/dialogue_box.gd" id="2_5ysmq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6fi6k"]
+bg_color = Color(1, 0.98, 0.92, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uo2fv"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.1, 0.075, 0.055, 0.86)
+border_width_left = 5
+border_color = Color(0.62, 0.2, 0.16, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_047uy"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.1, 0.075, 0.055, 0.86)
+border_width_left = 5
+border_color = Color(0.62, 0.2, 0.16, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5pdws"]
+content_margin_left = 18.0
+content_margin_top = 18.0
+content_margin_right = 18.0
+content_margin_bottom = 18.0
+bg_color = Color(0.1, 0.075, 0.055, 0.86)
+border_width_left = 5
+border_color = Color(0.62, 0.2, 0.16, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hd3ao"]
+bg_color = Color(0.55, 0.16, 0.13, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0i1j5"]
+bg_color = Color(0.4, 0.1, 0.09, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mphia"]
+bg_color = Color(0.68, 0.22, 0.16, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0m4u7"]
+bg_color = Color(0, 0, 0, 0)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_apjy4"]
+bg_color = Color(0, 0, 0, 0.25)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5n1hp"]
+bg_color = Color(0, 0, 0, 0.5)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eld54"]
+bg_color = Color(0, 0, 0, 0.5)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3swnk"]
+bg_color = Color(0, 0, 0, 0)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qkknv"]
+bg_color = Color(0, 0, 0, 0.25)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uxdf7"]
+bg_color = Color(0, 0, 0, 0.5)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5357l"]
+bg_color = Color(0, 0, 0, 0.5)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iypfu"]
+bg_color = Color(0, 0, 0, 0)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="Hud" type="CanvasLayer" unique_id=302514878]
+script = ExtResource("1_oo0fn")
+
+[node name="Crosshair" type="Panel" parent="." unique_id=1120692940]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = 3.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fi6k")
+
+[node name="Prompt" type="Label" parent="." unique_id=1022644260]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.12
+anchor_top = 0.56
+anchor_right = 0.88
+anchor_bottom = 0.62
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Message" type="Label" parent="." unique_id=1101245230]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.12
+anchor_top = 0.76
+anchor_right = 0.88
+anchor_bottom = 0.92
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Objective" type="PanelContainer" parent="." unique_id=72063129]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.02
+anchor_top = 0.03
+anchor_right = 0.02
+anchor_bottom = 0.03
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_uo2fv")
+
+[node name="Box" type="VBoxContainer" parent="Objective" unique_id=1037306797]
+layout_mode = 2
+
+[node name="Clock" type="Label" parent="Objective/Box" unique_id=1033406610]
+unique_name_in_owner = true
+modulate = Color(1, 0.86, 0.6, 1)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_font_sizes/font_size = 15
+
+[node name="ObjectiveText" type="Label" parent="Objective/Box" unique_id=1227330302]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(330, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="SignalBox" type="PanelContainer" parent="." unique_id=1943867090]
+unique_name_in_owner = true
+anchors_preset = -1
+anchor_left = 0.36
+anchor_top = 0.1
+anchor_right = 0.64
+anchor_bottom = 0.1
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_047uy")
+
+[node name="Box" type="VBoxContainer" parent="SignalBox" unique_id=1720503314]
+layout_mode = 2
+
+[node name="SignalText" type="Label" parent="SignalBox/Box" unique_id=9818393]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_font_sizes/font_size = 17
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SignalBar" type="ProgressBar" parent="SignalBox/Box" unique_id=1392141783]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+show_percentage = false
+
+[node name="Fade" type="ColorRect" parent="." unique_id=438735155]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.02, 0.02, 0.04, 0)
+
+[node name="Dialogue" type="PanelContainer" parent="." unique_id=1662147867 node_paths=PackedStringArray("hud")]
+anchors_preset = -1
+anchor_left = 0.14
+anchor_top = 0.95
+anchor_right = 0.86
+anchor_bottom = 0.95
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5pdws")
+script = ExtResource("2_5ysmq")
+hud = NodePath("..")
+
+[node name="Box" type="VBoxContainer" parent="Dialogue" unique_id=383380420]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Top" type="HBoxContainer" parent="Dialogue/Box" unique_id=720964060]
+layout_mode = 2
+
+[node name="Speaker" type="Label" parent="Dialogue/Box/Top" unique_id=632537178]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_font_sizes/font_size = 21
+autowrap_mode = 3
+
+[node name="Hint" type="Label" parent="Dialogue/Box/Top" unique_id=1328110075]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.6)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_font_sizes/font_size = 15
+text = "[E]"
+horizontal_alignment = 1
+
+[node name="Line" type="Label" parent="Dialogue/Box" unique_id=2118767626]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 3
+
+[node name="Choices" type="VBoxContainer" parent="Dialogue/Box" unique_id=176259406]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="DayEnd" type="Control" parent="." unique_id=1515643570]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="EndTitle" type="Label" parent="DayEnd" unique_id=675569018]
+layout_mode = 0
+anchor_left = 0.12
+anchor_top = 0.16
+anchor_right = 0.88
+anchor_bottom = 0.28
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 46
+text = "DAY_END"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Stats" type="Label" parent="DayEnd" unique_id=1073354652]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.12
+anchor_top = 0.34
+anchor_right = 0.88
+anchor_bottom = 0.62
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/line_spacing = 10
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Tomorrow" type="Label" parent="DayEnd" unique_id=1168720266]
+layout_mode = 0
+anchor_left = 0.12
+anchor_top = 0.66
+anchor_right = 0.88
+anchor_bottom = 0.73
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 21
+text = "TOMORROW"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Again" type="Button" parent="DayEnd" unique_id=198831724]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.78
+anchor_right = 0.5
+anchor_bottom = 0.78
+offset_left = -170.0
+offset_right = 170.0
+offset_bottom = 57.6
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_hd3ao")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0i1j5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mphia")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0m4u7")
+text = "AGAIN"
+
+[node name="Menu" type="ColorRect" parent="." unique_id=1673390318]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.07, 0.09, 0.05, 0.55)
+
+[node name="Title" type="Label" parent="Menu" unique_id=1422128966]
+layout_mode = 0
+anchor_left = 0.12
+anchor_top = 0.24
+anchor_right = 0.88
+anchor_bottom = 0.38
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 60
+text = "TITLE"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Subtitle" type="Label" parent="Menu" unique_id=1201368082]
+layout_mode = 0
+anchor_left = 0.12
+anchor_top = 0.385
+anchor_right = 0.88
+anchor_bottom = 0.45
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 23
+text = "SUBTITLE"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Controls" type="Label" parent="Menu" unique_id=2105236322]
+layout_mode = 0
+anchor_left = 0.12
+anchor_top = 0.78
+anchor_right = 0.88
+anchor_bottom = 0.9
+theme_override_colors/font_color = Color(1, 0.97, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.05, 0.75)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 17
+text = "CONTROLS"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Play" type="Button" parent="Menu" unique_id=1864517374]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.52
+anchor_right = 0.5
+anchor_bottom = 0.52
+offset_left = -170.0
+offset_right = 170.0
+offset_bottom = 57.6
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_hd3ao")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0i1j5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mphia")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0m4u7")
+text = "PLAY"
+
+[node name="NewDay" type="Button" parent="Menu" unique_id=612458377]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.635
+anchor_right = 0.5
+anchor_bottom = 0.635
+offset_left = -150.0
+offset_right = 150.0
+offset_bottom = 40.8
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_apjy4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5n1hp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_eld54")
+theme_override_styles/focus = SubResource("StyleBoxFlat_3swnk")
+text = "NEW_DAY"
+
+[node name="Language" type="Button" parent="Menu" unique_id=1834036991]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.71
+anchor_right = 0.5
+anchor_bottom = 0.71
+offset_left = -90.0
+offset_right = 90.0
+offset_bottom = 40.8
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_qkknv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_uxdf7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5357l")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iypfu")
+text = "LANGUAGE"

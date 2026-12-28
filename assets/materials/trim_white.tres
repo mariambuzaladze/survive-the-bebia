@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/plaster.jpg" id="1_jddyd"]
+[ext_resource type="Texture2D" path="res://assets/textures/plaster_n.jpg" id="2_27a57"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_color = Color(1.4, 1.36, 1.22, 1)
+albedo_texture = ExtResource("1_jddyd")
+metallic_specular = 0.3
+roughness = 0.55
+normal_enabled = true
+normal_texture = ExtResource("2_27a57")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

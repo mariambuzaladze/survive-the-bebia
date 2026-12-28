@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/concrete.jpg" id="1_pjbmf"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete_n.jpg" id="2_2m3hc"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_color = Color(1.7, 1.68, 1.6, 1)
+albedo_texture = ExtResource("1_pjbmf")
+metallic_specular = 0.3
+roughness = 0.9
+normal_enabled = true
+normal_texture = ExtResource("2_2m3hc")
+uv1_scale = Vector3(0.7, 0.7, 0.7)
+texture_filter = 5

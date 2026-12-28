@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/roof_tin.jpg" id="1_wxofp"]
+[ext_resource type="Texture2D" path="res://assets/textures/roof_tin_n.jpg" id="2_rt28x"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.95, 0.82, 0.76, 1)
+albedo_texture = ExtResource("1_wxofp")
+metallic_specular = 0.3
+roughness = 0.55
+normal_enabled = true
+normal_texture = ExtResource("2_rt28x")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+texture_filter = 5

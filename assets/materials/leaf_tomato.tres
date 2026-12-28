@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_fsymt"]
+[ext_resource type="Texture2D" path="res://assets/foliage/tomato.png" id="2_rrunj"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_fsymt")
+shader_parameter/albedo_tex = ExtResource("2_rrunj")
+shader_parameter/tint = null
+shader_parameter/brightness = 0.75
+shader_parameter/cutoff = null
+shader_parameter/sway = 0.02
+shader_parameter/sway_height = 1.2
+shader_parameter/glow_through = null
+shader_parameter/ground_shade = 0.5
+shader_parameter/tex_size = null

@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_7m2m1"]
+[ext_resource type="Texture2D" path="res://assets/foliage/branch_broad.png" id="2_bwyfc"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7m2m1")
+shader_parameter/albedo_tex = ExtResource("2_bwyfc")
+shader_parameter/tint = Color(0.95, 0.92, 0.85, 1)
+shader_parameter/brightness = 0.85
+shader_parameter/cutoff = null
+shader_parameter/sway = 0.05
+shader_parameter/sway_height = 5.0
+shader_parameter/glow_through = 0.4
+shader_parameter/ground_shade = null
+shader_parameter/tex_size = null

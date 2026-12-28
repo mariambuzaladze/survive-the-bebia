@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_u4wfk"]
+[ext_resource type="Texture2D" path="res://assets/foliage/corn_plant.png" id="2_85pjq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_u4wfk")
+shader_parameter/albedo_tex = ExtResource("2_85pjq")
+shader_parameter/tint = Color(1, 0.95, 0.75, 1)
+shader_parameter/brightness = 0.6
+shader_parameter/cutoff = null
+shader_parameter/sway = 0.08
+shader_parameter/sway_height = 2.0
+shader_parameter/glow_through = null
+shader_parameter/ground_shade = 0.5
+shader_parameter/tex_size = null

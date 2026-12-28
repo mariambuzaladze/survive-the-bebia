@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/roof_corrugated.jpg" id="1_ybf4y"]
+[ext_resource type="Texture2D" path="res://assets/textures/roof_corrugated_n.jpg" id="2_1pdt1"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_ybf4y")
+metallic_specular = 0.3
+roughness = 0.6
+normal_enabled = true
+normal_texture = ExtResource("2_1pdt1")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

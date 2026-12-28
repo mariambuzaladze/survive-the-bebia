@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/apron.png" id="1_a4wq2"]
+
+[resource]
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.52, 0.53, 0.58, 1)
+albedo_texture = ExtResource("1_a4wq2")
+metallic_specular = 0.3
+roughness = 0.95
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+texture_filter = 5

@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/terrain.gdshader" id="1_n5rlt"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground_dirt.jpg" id="2_jq0u0"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground_grass.jpg" id="3_e7cy3"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground_gravel.jpg" id="4_dicvw"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground_soil.jpg" id="5_2njj2"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_n5rlt")
+shader_parameter/grass_tex = ExtResource("3_e7cy3")
+shader_parameter/dirt_tex = ExtResource("2_jq0u0")
+shader_parameter/gravel_tex = ExtResource("4_dicvw")
+shader_parameter/soil_tex = ExtResource("5_2njj2")
+shader_parameter/grass_tint = null
+shader_parameter/dirt_tint = Vector3(0.95, 0.98, 1.25)
+shader_parameter/gravel_tint = Vector3(1.55, 1.6, 1.65)
+shader_parameter/forest_colour = null

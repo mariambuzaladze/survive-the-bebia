@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1_qhqgy"]
+[ext_resource type="Script" path="res://scripts/interaction/interactor.gd" id="2_dqkch"]
+[ext_resource type="PackedScene" path="res://assets/models/story/phone.glb" id="3_qlg0r"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tuyoq"]
+radius = 0.26
+height = 1.74
+
+[node name="Player" type="CharacterBody3D" unique_id=731700015]
+collision_layer = 2
+collision_mask = 9
+floor_max_angle = 0.83775806
+floor_snap_length = 0.35
+script = ExtResource("1_qhqgy")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1065160081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.87, 0)
+shape = SubResource("CapsuleShape3D_tuyoq")
+
+[node name="Head" type="Node3D" parent="." unique_id=34618540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.62, 0)
+
+[node name="Camera" type="Camera3D" parent="Head" unique_id=224019744]
+current = true
+fov = 70.0
+near = 0.06
+far = 700.0
+
+[node name="Interactor" type="RayCast3D" parent="Head/Camera" unique_id=1844368449 node_paths=PackedStringArray("player")]
+target_position = Vector3(0, 0, -2.3)
+collision_mask = 5
+collide_with_areas = true
+script = ExtResource("2_dqkch")
+player = NodePath("../../..")
+
+[node name="Phone" type="Node3D" parent="Head/Camera" unique_id=341147636 instance=ExtResource("3_qlg0r")]
+transform = Transform3D(0.9638496, -0.12606804, 0.23473579, 0.067684405, 0.96793216, 0.2419219, -0.25770694, -0.21728837, 0.9414738, 0.12, -0.215, -0.36)
+visible = false
+
+[node name="Feet" type="AudioStreamPlayer" parent="." unique_id=398417111]
+volume_db = -14.0

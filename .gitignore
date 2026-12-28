@@ -1,0 +1,12 @@
+.godot/
+tools/
+build/
+android/
+pipeline/source/
+*.tmp
+__pycache__/
+*.pyc
+*.log
+.env*
+.DS_Store
+.vercel/

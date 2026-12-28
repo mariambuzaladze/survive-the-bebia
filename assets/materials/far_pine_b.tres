@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_q5m13"]
+[ext_resource type="Texture2D" path="res://assets/foliage/pine_far_b.png" id="2_2w8jk"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_q5m13")
+shader_parameter/albedo_tex = ExtResource("2_2w8jk")
+shader_parameter/tint = Color(1, 0.95, 0.72, 1)
+shader_parameter/brightness = 0.52
+shader_parameter/cutoff = 0.35
+shader_parameter/sway = 0.0
+shader_parameter/sway_height = null
+shader_parameter/glow_through = null
+shader_parameter/ground_shade = null
+shader_parameter/tex_size = null

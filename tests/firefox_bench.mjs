@@ -1,0 +1,8 @@
+// Runs the benchmark in the installed Firefox with a temporary profile kept inside build/.
+import http from 'http'; import fs from 'fs'; import path from 'path'; import { spawn } from 'child_process'; import { fileURLToPath } from 'url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), prof = root + '/build/firefox_test_profile'; fs.mkdirSync(prof, { recursive: true });
+fs.writeFileSync(prof + '/user.js', ['browser.shell.checkDefaultBrowser', 'browser.aboutwelcome.enabled', 'datareporting.policy.dataSubmissionEnabled', 'toolkit.telemetry.reportingpolicy.firstRun', 'browser.sessionstore.resume_from_crash'].map(k => `user_pref("${k}", false);`).join('\n'));
+let ff; const srv = http.createServer((q, r) => { if (q.url === '/bench') { let s = ''; q.on('data', d => s += d); q.on('end', () => { r.end(); const b = JSON.parse(s); console.log('firefox', b.window, b.renderer); console.log(b.views.map(v => `v${v.view}: ${v.fps}fps p99 ${v.p99_ms}ms`).join('\n')); ff.kill(); setTimeout(() => process.exit(0), 1500); }); return; }
+  const f = path.join(root, 'build/web', path.normalize(new URL(q.url, 'http://x').pathname)); if (!f.startsWith(root + '/build/web') || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, { 'content-type': { '.html': 'text/html', '.js': 'text/javascript', '.wasm': 'application/wasm' }[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
+srv.listen(0, '127.0.0.1', () => { ff = spawn('firefox', ['--no-remote', '--profile', prof, '--width', '1600', '--height', '1000', `http://127.0.0.1:${srv.address().port}/index.html?bench=1`], { stdio: 'ignore' }); setTimeout(() => { console.log('timed out'); ff.kill(); process.exit(1); }, 85000); });

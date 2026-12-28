@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_eckyo"]
+[ext_resource type="Texture2D" path="res://assets/foliage/marigold.png" id="2_e5ifi"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_eckyo")
+shader_parameter/albedo_tex = ExtResource("2_e5ifi")
+shader_parameter/tint = null
+shader_parameter/brightness = null
+shader_parameter/cutoff = null
+shader_parameter/sway = 0.02
+shader_parameter/sway_height = 0.5
+shader_parameter/glow_through = null
+shader_parameter/ground_shade = 0.7
+shader_parameter/tex_size = null

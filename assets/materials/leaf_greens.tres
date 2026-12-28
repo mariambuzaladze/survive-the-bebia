@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_0yf6w"]
+[ext_resource type="Texture2D" path="res://assets/foliage/greens.png" id="2_ns65v"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_0yf6w")
+shader_parameter/albedo_tex = ExtResource("2_ns65v")
+shader_parameter/tint = null
+shader_parameter/brightness = null
+shader_parameter/cutoff = null
+shader_parameter/sway = 0.01
+shader_parameter/sway_height = null
+shader_parameter/glow_through = null
+shader_parameter/ground_shade = 0.7
+shader_parameter/tex_size = 256.0

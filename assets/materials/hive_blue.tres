@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/wood_painted.jpg" id="1_m7wo3"]
+[ext_resource type="Texture2D" path="res://assets/textures/wood_painted_n.jpg" id="2_u5k3e"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.7, 1.1, 1.5, 1)
+albedo_texture = ExtResource("1_m7wo3")
+metallic_specular = 0.3
+roughness = 0.9
+normal_enabled = true
+normal_texture = ExtResource("2_u5k3e")
+texture_filter = 5

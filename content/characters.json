@@ -1,0 +1,15 @@
+{
+  "bebia":  { "name": {"ka": "ბებია", "en": "Bebia"}, "color": "f2b8a0", "speed": 0.95, "voice_db": -9 },
+  "tsiala": { "name": {"ka": "ციალა", "en": "Tsiala"}, "color": "8fd0dc", "speed": 1.0, "voice_db": -11 },
+  "nodari": { "name": {"ka": "ნოდარი", "en": "Nodari"}, "color": "d9c08a", "speed": 1.1, "voice_db": -8 },
+  "eteri":  { "name": {"ka": "ეთერი", "en": "Eteri"}, "color": "a8dcb8", "speed": 0.95, "voice_db": -10 },
+  "luka":   { "name": {"ka": "ლუკა (ტელეფონში)", "en": "Luka (on the phone)"}, "color": "c9d4ff" },
+  "phone":  { "name": {"ka": "ტელეფონი", "en": "Phone"}, "color": "c9d4ff" },
+  "me":     { "name": {"ka": "შენ", "en": "You"}, "color": "ffffff" },
+  "grips": {
+    "broom":           { "bone": "hand_r", "position": [-0.523, 0.386, -0.684], "rotation": [-52, 101, 123] },
+    "phone":           { "bone": "hand_l", "position": [-0.023, 0.073, 0.012], "rotation": [6, -94, 57] },
+    "plate":           { "bone": "hand_r", "position": [0.053, 0.170, -0.010], "rotation": [-54, -160, 113] },
+    "sweater_folded":  { "bone": "hand_r", "position": [0.045, 0.187, -0.018], "rotation": [-54, -160, 113] }
+  }
+}

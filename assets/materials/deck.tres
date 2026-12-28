@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/wood_brown.jpg" id="1_xqdps"]
+[ext_resource type="Texture2D" path="res://assets/textures/wood_brown_n.jpg" id="2_mb4ti"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.8, 0.72, 0.62, 1)
+albedo_texture = ExtResource("1_xqdps")
+metallic_specular = 0.3
+roughness = 0.9
+normal_enabled = true
+normal_texture = ExtResource("2_mb4ti")
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+texture_filter = 5

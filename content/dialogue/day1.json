@@ -1,0 +1,360 @@
+{
+"conversations": {
+
+"welcome": [
+  {"who": "bebia", "face": "happy", "ka": "მოდი აქ, ბებიას სიცოცხლე! მოდი, ჩაგეხუტო!", "en": "Come here, light of my life! Come, let me hug you!"},
+  {"who": "bebia", "face": "shocked", "anim": "talk", "ka": "ვაიმე, რა გამხდარხარ! ძვალი და ტყავი დარჩენილხარ. თბილისში არაფერს გაჭმევენ?", "en": "Vaime, how thin you are! Skin and bones. Do they not feed you in Tbilisi?"},
+  {"who": "bebia", "face": "curious", "anim": "ask", "ka": "გზაში მაინც ჭამე რამე?", "en": "Did you at least eat something on the road?"},
+  {"choices": [
+    {"ka": "კი, მარშრუტკაში ლობიანი ვჭამე.", "en": "Yes, I had a lobiani on the marshrutka.", "set": ["said_lobiani"], "then": [
+      {"who": "bebia", "face": "stern", "anim": "scold", "ka": "მარშრუტკის ლობიანი?! ეგ საჭმელი კი არა, უბედურებაა, შვილო!", "en": "A marshrutka lobiani?! That is not food, child, that is a tragedy!"}]},
+    {"ka": "არა, ბებო. ძალიან მშია.", "en": "No, bebo. I'm starving.", "set": ["said_hungry"], "then": [
+      {"who": "bebia", "face": "happy", "anim": "talk", "ka": "აი, ეს მესმის! ჩემი სისხლი და ხორცი ხარ!", "en": "Now that is what I like to hear! My own flesh and blood!"}]},
+    {"ka": "არ მშია, ბებო, მართლა.", "en": "I'm not hungry, bebo, really.", "set": ["said_not_hungry"], "then": [
+      {"who": "bebia", "face": "stern", "anim": "scold", "ka": "რას ჰქვია, არ მშია? მაგას მე ვწყვეტ.", "en": "What do you mean, not hungry? I decide that."}]}]},
+  {"who": "bebia", "face": "warm", "anim": "talk", "ka": "მთელი ზაფხული ჩემთან ხარ. სექტემბრამდე ათ კილოს მოგამატებინებ, აი, ნახავ.", "en": "You are mine for the whole summer. Ten kilos by September, you'll see."},
+  {"who": "bebia", "anim": "talk", "ka": "ჩანთა მე მომეცი. რა არის მძიმე? გუშინ სამი ტომარა კარტოფილი მარტომ ავიტანე.", "en": "Give me that bag. Heavy? Yesterday I carried three sacks of potatoes on my own."},
+  {"who": "bebia", "face": "warm", "anim": "ask", "ka": "წამოდი სამზარეულოში, დაჯექი და ჭამე. ცივდება!", "en": "Come to the kitchen, sit down and eat. It's getting cold!"}
+],
+
+"gate_hungry": [
+  {"who": "bebia", "face": "stern", "anim": "scold", "ka": "უჭმელი სად მიდიხარ?! ხალხი რას იტყვის, ბებიამ ბავშვი მშიერი გამოუშვაო?", "en": "Where are you going without eating?! What will people say, that I let the child out hungry?"},
+  {"choices": [
+    {"ka": "უბრალოდ გზას ვუყურებ.", "en": "I'm only looking at the road.", "then": [
+      {"who": "bebia", "anim": "talk", "ka": "გზა ხვალაც აქ იქნება. ხაჭაპური არა.", "en": "The road will still be here tomorrow. The khachapuri won't."}]},
+    {"ka": "ხუთ წუთში მოვალ!", "en": "Back in five minutes!", "then": [
+      {"who": "bebia", "anim": "talk", "ka": "ჯერ სუფრა, მერე ქუჩა. ასე იყო და ასე იქნება.", "en": "First the table, then the street. So it was and so it shall be."}]}]},
+  {"set": ["tried_to_escape"]}
+],
+
+"talk_hungry": [
+  {"who": "bebia", "face": "stern", "anim": "ask", "ka": "ჭამა ლაპარაკით არ იწყება, შვილო. დაჯექი მაგიდასთან!", "en": "Eating does not begin with talking, child. Sit down at the table!"}
+],
+
+"meal_start": [
+  {"who": "bebia", "face": "happy", "anim": "offer", "if": "said_lobiani", "ka": "აი, ეს არის საჭმელი! მარშრუტკაში ასეთს არ მოგცემენ.", "en": "Now this is food! You don't get this on a marshrutka."},
+  {"who": "bebia", "face": "happy", "anim": "offer", "if": "!said_lobiani", "ka": "აი, ასე! ეს ხაჭაპური დილით გამოვაცხვე, შენთვის.", "en": "There! I baked this khachapuri this morning, for you."},
+  {"who": "bebia", "face": "warm", "anim": "talk", "ka": "ჭამე, ჭამე. მე აქ ვიდგები და გიყურებ.", "en": "Eat, eat. I'll stand here and watch you."}
+],
+
+"meal_leaving": [
+  {"who": "bebia", "face": "shocked", "anim": "scold", "ka": "სად ადექი?! ლუკმა არ ჩაგიდია პირში!", "en": "Why did you get up?! You haven't had a single bite!"},
+  {"choices": [
+    {"ka": "კარგი, კარგი, ვჯდები.", "en": "All right, all right, I'm sitting.", "then": [
+      {"who": "bebia", "face": "warm", "ka": "ჰო, აბა რა.", "en": "Well, of course you are."}]},
+    {"ka": "მართლა არ მშია, ბებო.", "en": "I'm really not hungry, bebo.", "set": ["refused_food"], "then": [
+      {"who": "bebia", "face": "sad", "anim": "talk", "ka": "კარგი… ციალას შვილიშვილი სამ თეფშს ჭამს ერთ დაჯდომაზე. მაგრამ მე არაფერს ვამბობ.", "en": "Fine… Tsiala's grandchild eats three plates in one sitting. But I'm not saying anything."}]}]}
+],
+
+"meal_khinkali": [
+  {"who": "bebia", "face": "happy", "anim": "talk", "ka": "ხინკალიც მაქვს! ახლავე მოვიტან. არ გაინძრე!", "en": "I have khinkali too! I'll bring it right now. Don't you move!"}
+],
+
+"caught_hiding": [
+  {"who": "bebia", "face": "shocked", "anim": "scold", "ka": "ეგ რა არის? ხაჭაპური ჯიბეში?!", "en": "What is that? Khachapuri in your pocket?!"},
+  {"choices": [
+    {"ka": "გზისთვის მინდოდა…", "en": "It was for the road…", "then": [
+      {"who": "bebia", "face": "warm", "anim": "talk", "ka": "გზისთვის ცალკე გამოგიცხობ! ექვსი ცალი გეყოფა?", "en": "For the road I'll bake you separate ones! Will six be enough?"}]},
+    {"ka": "ძაღლისთვის.", "en": "It's for the dog.", "then": [
+      {"who": "bebia", "face": "stern", "anim": "ask", "ka": "ძაღლს თავისი აქვს! შენზე მეტს ჭამს, სხვათა შორის.", "en": "The dog has his own! He eats more than you do, by the way."}]}]}
+],
+
+"meal_more": [
+  {"who": "bebia", "face": "happy", "anim": "offer", "ka": "აჰა, ცხელ-ცხელი! ეს მხოლოდ დასაწყისია.", "en": "Here, piping hot! And this is only the beginning."},
+  {"choices": [
+    {"ka": "შენი ხინკალი მენატრებოდა!", "en": "I missed your khinkali!", "set": ["eats_all"], "then": [
+      {"who": "bebia", "face": "happy", "ka": "ჭამე, ბებიას სიხარულო. კუდები დატოვე, დავთვლი.", "en": "Eat, my joy. Leave the tops, I'll be counting them."}]},
+    {"ka": "ბებო, აღარ შემიძლია, გავსკდები.", "en": "Bebo, I can't, I'm going to burst.", "then": [
+      {"who": "bebia", "face": "curious", "anim": "ask", "ka": "ერთი ცალი! ერთი ხინკლით ჯერ არავინ გამსკდარა.", "en": "Just one! Nobody has ever burst from one khinkali."},
+      {"choices": [
+        {"ka": "კარგი, ერთი.", "en": "Fine. One.", "set": ["eats_one"], "then": [
+          {"who": "bebia", "face": "happy", "ka": "ხომ ვიცოდი!", "en": "I knew it!"}]},
+        {"ka": "არა, ბებო. მართლა ვეღარ.", "en": "No, bebo. I truly can't.", "set": ["refused_khinkali"], "then": [
+          {"who": "bebia", "face": "sad", "anim": "talk", "ka": "კარგი… არაფერია. სამი საათი ვახვევდი, მაგრამ არაფერია.", "en": "Fine… it's nothing. I spent three hours folding them, but it's nothing."}]}]}]}]}
+],
+
+"meal_done": [
+  {"who": "bebia", "face": "happy", "anim": "talk", "if": "eats_all", "ka": "აი, ეს არის ბავშვი! სამივე კუდი აქ არის. დღესვე დავურეკავ ციალას.", "en": "Now that is a proper child! All three tops are here. I'm calling Tsiala today."},
+  {"who": "bebia", "face": "warm", "anim": "talk", "if": "eats_one", "ka": "ერთიც კარგია. დანარჩენს ვახშმად შეჭამ.", "en": "One is a start. You'll have the rest for dinner."},
+  {"who": "bebia", "anim": "ask", "ka": "ახლა შენი ჩანთა ამოალაგე, საძინებელშია. სვიტრები კარადაში დაკიდე!", "en": "Now go and unpack, your bag is in the bedroom. Hang the sweaters in the wardrobe!"}
+],
+
+"unpack": [
+  {"who": "me", "ka": "ორი მაისური, ლეპტოპი, საგამოცდო წიგნი… და სამი სვიტრი, რომელიც მე არ ჩამილაგებია.", "en": "Two T-shirts, a laptop, an exam book… and three sweaters I did not pack."},
+  {"who": "phone", "ka": "ქსელი არ არის. გელოდება 14 შეტყობინება.", "en": "No service. 14 messages are waiting for you."},
+  {"who": "me", "ka": "შანსი არ არის, ასე მთელი ზაფხული გავძლო. ბებიამ უნდა იცოდეს, აქ სად იჭერს.", "en": "No way I survive a whole summer like this. Bebia must know where there's a signal."}
+],
+
+"ask_signal": [
+  {"who": "bebia", "face": "curious", "anim": "ask", "ka": "ამოალაგე? სვიტრები დაკიდე?", "en": "Did you unpack? Did you hang up the sweaters?"},
+  {"choices": [
+    {"ka": "ბებო, აქ ტელეფონი სად იჭერს?", "en": "Bebo, where do phones work around here?", "then": [
+      {"who": "bebia", "anim": "talk", "ka": "წყაროსთან, გზის გაღმა. თუ ქარი არ არის. ნოდარი სულ იქ დგას და ცას უყურებს.", "en": "By the spring, across the road. If there's no wind. Nodari is always standing there staring at the sky."}]},
+    {"ka": "ცოტას გავისეირნებ და მოვალ.", "en": "I'm going for a little walk.", "then": [
+      {"who": "bebia", "face": "stern", "anim": "ask", "ka": "სად? ვისთან? რატომ? …კარგი, წყარომდე. იქ ტელეფონიც იჭერს.", "en": "Where? With whom? Why? …Fine, as far as the spring. Phones work there too."}]}]},
+  {"who": "bebia", "face": "warm", "anim": "talk", "ka": "სანამ წახვალ, ერთი საქმე მაქვს. ეთერის ტყემალს დავპირდი. ლურჯ ჭიშკართან ცხოვრობს, გასვლისას ხელმარჯვნივ.", "en": "Before you go, a small errand. I promised Eteri some tkemali. She lives by the blue gate, to the right as you go out."},
+  {"who": "bebia", "anim": "scold", "ka": "მწვანე ქილა წაიღე, საკუჭნაოშია. წითელი არა! წითელი სტუმრებისთვისაა.", "en": "Take the green jar from the pantry. Not the red one! The red one is for guests."},
+  {"choices": [
+    {"ka": "კარგი, ბებო.", "en": "All right, bebo.", "then": [
+      {"who": "bebia", "face": "happy", "ka": "შენ გენაცვალოს ბებია!", "en": "Your bebia would do anything for you!"}]},
+    {"ka": "მე სტუმარი არ ვარ?", "en": "Am I not a guest?", "then": [
+      {"who": "bebia", "face": "happy", "anim": "talk", "ka": "შენ სტუმარი კი არა, მუშახელი ხარ.", "en": "You are not a guest. You are the workforce."}]}]}
+],
+
+"gate_no_jar": [
+  {"who": "bebia", "face": "stern", "anim": "scold", "ka": "ტყემალი სად არის? ხელცარიელი მეზობელთან ვინ მიდის?!", "en": "Where is the tkemali? Who visits a neighbour empty-handed?!"}
+],
+
+"gate_sweater": [
+  {"who": "bebia", "face": "curious", "anim": "ask", "ka": "სად მიდიხარ?", "en": "Where are you going?"},
+  {"choices": [
+    {"ka": "ეთერისთან. შენ არ გამგზავნე?", "en": "To Eteri's. You sent me, remember?", "then": [
+      {"who": "bebia", "anim": "talk", "ka": "მე გაგგზავნე, მაგრამ მაინც უნდა გკითხო.", "en": "I sent you, but I still have to ask."}]},
+    {"ka": "თურქეთში, ბებო.", "en": "To Turkey, bebo.", "then": [
+      {"who": "bebia", "face": "shocked", "anim": "scold", "ka": "თურქეთში?! ჩაის დალევ და ისე წახვალ!", "en": "To Turkey?! Not before you've had tea!"}]}]},
+  {"who": "bebia", "face": "warm", "anim": "offer", "ka": "სვიტრი ჩაიცვი, გაცივდები.", "en": "Put on a sweater, you'll catch a cold."},
+  {"choices": [
+    {"ka": "ბებო, ოცდაათი გრადუსია!", "en": "Bebo, it's thirty degrees!", "set": ["sweaters_offered+1", "refused_sweater"], "then": [
+      {"who": "bebia", "face": "stern", "anim": "scold", "ka": "ოცდაათია, მაგრამ ნიავია. ნიავი ყველაზე საშიშია!", "en": "Thirty, but there's a breeze. The breeze is the most dangerous part!"}]},
+    {"ka": "კარგი, ჩავიცვამ.", "en": "Fine, I'll wear it.", "set": ["sweaters_offered+1", "wearing_sweater"], "then": [
+      {"who": "bebia", "face": "happy", "anim": "talk", "ka": "აი, ახლა მშვიდად ვიქნები. ოფლი ჯანმრთელობაა.", "en": "There, now I can be at peace. Sweating is healthy."}]}]}
+],
+
+"tsiala_questions": [
+  {"who": "tsiala", "face": "happy", "anim": "sit_talk", "ka": "უი, ვინ მოსულა! შენ ის ბავშვი არ ხარ, ოთხი წლისა ჩვენს ღობეში რომ გაიჭედე?", "en": "Oh, look who's here! Aren't you the child who got stuck in our fence at the age of four?"},
+  {"choices": [
+    {"ka": "კი, ეგ მე ვარ.", "en": "Yes, that was me.", "then": [
+      {"who": "tsiala", "face": "happy", "anim": "sit_talk", "ka": "სამმა კაცმა ძლივს გამოგწია! ღობე დღემდე მოღუნულია.", "en": "It took three men to pull you out! The fence is still bent."}]},
+    {"ka": "არა, სხვა იყო.", "en": "No, that was someone else.", "then": [
+      {"who": "tsiala", "face": "curious", "anim": "sit_talk", "ka": "შენ იყავი, შენ. სურათი მაქვს.", "en": "It was you. I have a photograph."}]}]},
+  {"set": ["questions+1"]},
+  {"who": "tsiala", "face": "curious", "anim": "sit_talk", "ka": "და რაზე სწავლობ?", "en": "And what are you studying?"},
+  {"choices": [
+    {"ka": "პროგრამირებაზე.", "en": "Programming.", "set": ["rumour_programmer"], "then": [
+      {"who": "tsiala", "face": "shocked", "anim": "sit_talk", "ka": "კომპიუტერებს აკეთებ? ჩემს ტელევიზორს კვამლი ასდის, გამოივლი ხვალ?", "en": "You fix computers? There's smoke coming out of my television, can you drop by tomorrow?"}]},
+    {"ka": "სამართალზე.", "en": "Law.", "set": ["rumour_law"], "then": [
+      {"who": "tsiala", "face": "shocked", "anim": "sit_talk", "ka": "უი, მოსამართლე! ნოდარს მიწის საქმე აქვს ძმასთან, ოცი წელია.", "en": "Oh, a judge! Nodari has had a land dispute with his brother for twenty years."}]},
+    {"ka": "ჯერ არ ვიცი.", "en": "I don't know yet.", "set": ["rumour_lost"], "then": [
+      {"who": "tsiala", "face": "sad", "anim": "sit_talk", "ka": "არ იცის! ვაი, საწყალი ბებიაშენი.", "en": "Doesn't know! Oh, your poor grandmother."}]}]},
+  {"set": ["questions+1"]},
+  {"who": "tsiala", "face": "curious", "anim": "sit_talk", "ka": "ბინას რამდენად ქირაობ? ერთი ოთახია თუ ორი? ფანჯარა ეზოში გადის თუ ქუჩაში?", "en": "How much is your rent? One room or two? Does the window face the yard or the street?"},
+  {"choices": [
+    {"ka": "ათასი ლარი. ერთი ოთახი.", "en": "A thousand lari. One room.", "then": [
+      {"who": "tsiala", "face": "shocked", "anim": "sit_talk", "ka": "ათასი?! აქ მაგ ფულით ხბოს იყიდი, და ხბო მაინც გაიზრდება!", "en": "A thousand?! Here that buys you a calf, and a calf at least grows!"}]},
+    {"ka": "ქალბატონო ციალა, პოლიციაში მუშაობდით?", "en": "Did you use to work for the police?", "then": [
+      {"who": "tsiala", "face": "happy", "anim": "sit_talk", "ka": "ფოსტაში, ოცდაათი წელი. პოლიცია ჩვენ გვეკითხებოდა.", "en": "At the post office, thirty years. The police used to ask us."}]}]},
+  {"set": ["questions+3"]},
+  {"who": "tsiala", "face": "curious", "anim": "sit_talk", "ka": "და ქორწილი როდის გვაქვს?", "en": "And when is the wedding?"},
+  {"choices": [
+    {"ka": "ჯერ გამოცდები ჩავაბარო.", "en": "Let me pass my exams first.", "then": [
+      {"who": "tsiala", "face": "warm", "anim": "sit_talk", "ka": "ერთი მეორეს ხელს არ უშლის, შვილო.", "en": "One does not get in the way of the other, dear."}]},
+    {"ka": "ვიღაც უკვე მყავს…", "en": "There is already somebody…", "set": ["rumour_wedding"], "then": [
+      {"who": "tsiala", "face": "shocked", "anim": "sit_talk", "ka": "ვინ?! ვისი გვარისაა? …არავის ვეტყვი. ნოდარი არ ითვლება.", "en": "Who?! What family? …I won't tell a soul. Nodari doesn't count."}]},
+    {"ka": "მეჩქარება, ტყემალი მიმაქვს!", "en": "I have to run, I'm delivering tkemali!", "then": [
+      {"who": "tsiala", "face": "sad", "anim": "sit_talk", "ka": "ასე უცებ? თერთმეტი კითხვა კიდევ მქონდა.", "en": "So soon? I had eleven more questions."}]}]},
+  {"set": ["questions+1", "met_tsiala"]}
+],
+
+"tsiala_again": [
+  {"who": "tsiala", "face": "happy", "anim": "sit_talk", "if": "helped_eteri", "ka": "ეთერის ტელეფონი გაგიკეთებია! ხუთი წუთის წინ იყო, ვიცი. ჩემი ტელევიზორი ხვალისთვის ჩავწერე.", "en": "You fixed Eteri's phone! Five minutes ago, I know. I've put my television down for tomorrow."},
+  {"who": "tsiala", "face": "curious", "anim": "sit_talk", "if": "refused_eteri & !helped_eteri", "ka": "ეთერის უთხარი, არ მცალიაო? კარგი, კარგი. არაფერს ვამბობ.", "en": "You told Eteri you had no time? Fine, fine. I'm not saying anything."},
+  {"who": "tsiala", "face": "curious", "anim": "sit_talk", "ka": "ბებიაშენი სამჯერ გამოვიდა ჭიშკართან. ან შენ გეძებს, ან ამინდს ამოწმებს.", "en": "Your grandmother has come out to the gate three times. Either she's looking for you or she's checking the weather."}
+],
+
+"eteri": [
+  {"who": "eteri", "face": "happy", "anim": "talk", "ka": "გამარჯობა, შვილო! შენ მისი შვილიშვილი იქნები. ცხვირზე გიცანი!", "en": "Hello, dear! You must be her grandchild. I knew you by the nose!"},
+  {"set": ["met_eteri", "errand_done"]},
+  {"if": "jar_red", "then": [
+    {"who": "eteri", "face": "shocked", "anim": "talk", "ka": "წითელი?! ბებიაშენი წითელს არავის აძლევს. ცუდად ხომ არ არის?", "en": "The red one?! Your grandmother never gives anyone the red one. Is she ill?"}],
+   "else": [
+    {"who": "eteri", "face": "happy", "anim": "talk", "ka": "მწვანე ტყემალი! დალოცოს ღმერთმა ბებიაშენის ხელები.", "en": "Green tkemali! God bless your grandmother's hands."}]},
+  {"who": "eteri", "face": "sad", "anim": "phone", "ka": "ერთი რაღაც უნდა გთხოვო. ჩემი ლუკა იტალიიდან რეკავს, ვიდეოთი. ერთი თვეა ჩემს ყურს ელაპარაკება.", "en": "I wanted to ask you something. My Luka calls from Italy, on video. For a month he has been talking to my ear."},
+  {"choices": [
+    {"ka": "აბა, მაჩვენეთ.", "en": "Let me have a look.", "set": ["helping_eteri"]},
+    {"ka": "ახლა მეჩქარება, მაპატიეთ.", "en": "I'm in a hurry, I'm sorry.", "set": ["refused_eteri"], "then": [
+      {"who": "eteri", "face": "sad", "anim": "talk", "ka": "არაფერია, შვილო. დაგველოდება. მიჩვეულია.", "en": "It's nothing, dear. He'll wait. He's used to it."}]}]}
+],
+
+"eteri_again": [
+  {"who": "eteri", "face": "warm", "anim": "phone", "ka": "მოხვედი? ლუკა ისევ რეკავს. ისევ ყურს უყურებს.", "en": "You came back? Luka is calling again. He is looking at my ear again."},
+  {"choices": [
+    {"ka": "აბა, მაჩვენეთ.", "en": "Let me have a look.", "set": ["helping_eteri"]},
+    {"ka": "მოგვიანებით შემოვივლი.", "en": "I'll come by later.", "then": [
+      {"who": "eteri", "face": "sad", "ka": "კარგი, შვილო.", "en": "All right, dear."}]}]}
+],
+
+"phone_picture": [
+  {"who": "phone", "ka": "ეკრანზე ლუკაა. შენი კუთხე სულ შავია, და რაღაც ვარდისფერი მოძრაობს.", "en": "Luka is on the screen. Your corner is completely dark, and something pink is moving in it."},
+  {"who": "eteri", "face": "curious", "anim": "phone", "ka": "ამბობს, ბნელაო. დღისით როგორ ბნელა?", "en": "He says it's dark. How can it be dark in the daytime?"},
+  {"choices": [
+    {"ka": "კამერიდან თითი აიღეთ.", "en": "Take your finger off the camera.", "set": ["phone_picture_ok"]},
+    {"ka": "ტელეფონი გადატვირთეთ.", "en": "Try rebooting it.", "then": [
+      {"who": "eteri", "face": "stern", "anim": "talk", "ka": "გუშინ გადავტვირთე. ხუთი კილო კარტოფილი დავადე ზემოდან. არ უშველა.", "en": "I booted it yesterday. All the way across the yard. It didn't help."}]},
+    {"ka": "უფრო ხმამაღლა დაუძახეთ.", "en": "Shout a bit louder.", "then": [
+      {"who": "eteri", "face": "shocked", "anim": "phone_far", "ka": "ლუუუკააა! …არა. მარტო ძაღლი აყეფდა.", "en": "LUUUKAAA! …No. Only the dog answered."}]}]}
+],
+
+"phone_sound": [
+  {"who": "eteri", "face": "happy", "anim": "phone", "ka": "ვაიმე, მხედავს! ტუჩებს ამოძრავებს, მაგრამ ხმა არ ისმის.", "en": "Vaime, he can see me! His lips are moving, but there's no sound."},
+  {"who": "phone", "ka": "კუთხეში დინამიკის ნიშანია, გადახაზული.", "en": "In the corner there is a little loudspeaker, crossed out."},
+  {"choices": [
+    {"ka": "ეგ იტალიური ინტერნეტის ბრალია.", "en": "That's the Italian internet.", "then": [
+      {"who": "eteri", "face": "curious", "anim": "talk", "ka": "იტალიაში? იქ ხომ ყველა ყვირის!", "en": "In Italy? But everyone there shouts!"}]},
+    {"ka": "გვერდზე ღილაკს დააჭირეთ, ხმას აუწიეთ.", "en": "Press the button on the side, turn it up.", "set": ["phone_sound_ok"]},
+    {"ka": "ყურსასმენი გაქვთ?", "en": "Do you have headphones?", "then": [
+      {"who": "eteri", "face": "warm", "anim": "talk", "ka": "მაქვს. რადიოშია შეერთებული, 1994 წლიდან.", "en": "I do. They have been plugged into the radio since 1994."}]}]}
+],
+
+"phone_fixed": [
+  {"set": ["helped_eteri"]},
+  {"who": "luka", "ka": "დედა! გხედავ! ამ თვეში პირველად ვხედავ შენს სახეს და არა ყურს!", "en": "Mum! I can see you! It's the first time this month I see your face and not your ear!"},
+  {"who": "eteri", "face": "happy", "anim": "phone_far", "ka": "ლუკა! შვილო! …ჭამე რამე?", "en": "Luka! My son! …Have you eaten?"},
+  {"who": "luka", "ka": "ვჭამე, დედა…", "en": "I've eaten, Mum…"},
+  {"who": "eteri", "face": "happy", "anim": "talk", "ka": "ოქროს ხელები გაქვს, შვილო! ეს ჩურჩხელა შენია. ბებიაშენს არ უთხრა, ჩემი უკეთესია.", "en": "You have golden hands, dear! This churchkhela is for you. Don't tell your grandmother, but mine is better."}
+],
+
+"eteri_after": [
+  {"who": "eteri", "face": "happy", "anim": "talk", "ka": "ლუკამ თქვა, გამხდარი ხარო, დედა. მე! ხვალ კიდევ დარეკავს.", "en": "Luka said I look thin. Me! He's calling again tomorrow."}
+],
+
+"nodari": [
+  {"set": ["met_nodari"]},
+  {"who": "nodari", "face": "happy", "anim": "talk", "ka": "აჰა, თბილისელი! გელოდებოდი. შენზე ყველაფერი ვიცი.", "en": "Aha, the one from Tbilisi! I was expecting you. I know everything about you."},
+  {"who": "nodari", "anim": "talk", "if": "rumour_programmer", "ka": "ციალამ თქვა, კომპიუტერების პროფესორიაო. ჩემს ტრაქტორს ნახავ?", "en": "Tsiala says you're a professor of computers. Would you look at my tractor?"},
+  {"who": "nodari", "anim": "talk", "if": "rumour_law", "ka": "ციალამ თქვა, მოსამართლედ დანიშნესო. ჩემს ძმაზე ერთი სიტყვა მაქვს სათქმელი.", "en": "Tsiala says you've been appointed a judge. I'd like a word about my brother."},
+  {"who": "nodari", "face": "sad", "anim": "talk", "if": "rumour_lost", "ka": "ციალამ თქვა, უნივერსიტეტიდან გამოაგდესო. არაფერია, მეც გამომაგდეს. ავტობუსიდან.", "en": "Tsiala says you were thrown out of university. It's nothing, I was thrown out too. Off a bus."},
+  {"who": "nodari", "face": "curious", "anim": "talk", "if": "!met_tsiala", "ka": "ციალას გვერდი აუარე? ყოჩაღ. მე ორმოცი წელია ვერ ვახერხებ.", "en": "You got past Tsiala? Well done. I've been trying for forty years."},
+  {"who": "nodari", "anim": "talk", "if": "helped_eteri", "ka": "ეთერის ტელეფონი გაგიკეთებია. მთელმა სოფელმა უკვე იცის.", "en": "You fixed Eteri's phone. The whole village knows already."},
+  {"who": "nodari", "face": "stern", "anim": "talk", "if": "refused_eteri & !helped_eteri", "ka": "ეთერი ისევ ყურს აჩვენებს თავის ბიჭს. მე არაფერს გეუბნები, უბრალოდ ამბავია.", "en": "Eteri is still showing her boy her ear. I'm not telling you anything, it's just news."},
+  {"who": "nodari", "face": "curious", "anim": "talk", "if": "caught_hiding", "ka": "და ხაჭაპურს ჯიბეში ნუ მალავ. ბებიაშენმა სამ ოჯახში დარეკა.", "en": "And don't hide khachapuri in your pocket. Your grandmother phoned three families."},
+  {"who": "nodari", "face": "curious", "anim": "talk", "if": "refused_food", "ka": "ჭამაზე უარი უთხარი ბებიაშენს? მამაცი ხარ. ჩემს დროს ამისთვის ძეგლს დგამდნენ.", "en": "You refused your grandmother's food? You're brave. In my day they put up statues for that."},
+  {"if": "rumour_wedding", "then": [
+    {"who": "nodari", "face": "happy", "anim": "talk", "ka": "და ქორწილს გილოცავ! აგვისტოში, ხომ? კარავს მე მოვიტან.", "en": "And congratulations on the wedding! August, isn't it? I'll bring the tent."},
+    {"choices": [
+      {"ka": "რა ქორწილი?! არანაირი ქორწილი!", "en": "What wedding?! There is no wedding!", "then": [
+        {"who": "nodari", "face": "happy", "ka": "გასაგებია. საიდუმლოა. ხმას არ ამოვიღებ.", "en": "Understood. It's a secret. Not a word from me."}]},
+      {"ka": "მოიტანეთ, ბატონო ნოდარ. დიდი.", "en": "Please do, Mr Nodari. A big one.", "set": ["wedding_confirmed"], "then": [
+        {"who": "nodari", "face": "happy", "anim": "talk", "ka": "სამასკაციანი მაქვს! ღვინოზე არ იდარდო.", "en": "I have one for three hundred! Don't worry about the wine."}]}]}]},
+  {"who": "nodari", "anim": "talk", "ka": "ქსელი გინდა? აი, წყაროს ქვასთან დადექი, ტელეფონი მაღლა. და ნუ სუნთქავ.", "en": "Looking for a signal? Stand by the stone at the spring, phone up high. And don't breathe."}
+],
+
+"nodari_again": [
+  {"who": "nodari", "face": "happy", "anim": "talk", "if": "sweaters_offered >= 2", "ka": "სვიტრით გამოგყვა? დედაჩემმა ერთხელ ჯარში ჩამომიტანა ქუდი. ტანკში ვიჯექი.", "en": "She followed you with a sweater? My mother once brought a hat to the army for me. I was sitting in a tank."},
+  {"who": "nodari", "anim": "talk", "ka": "ახალი ამბავი ჯერ არ არის. ათ წუთში იქნება.", "en": "No news yet. There will be in ten minutes."}
+],
+
+"spring_no_sweater": [
+  {"who": "bebia", "face": "stern", "anim": "scold", "ka": "ვიცოდი! წყალთან, ნიავში, უსვიტროდ!", "en": "I knew it! By the water, in the breeze, without a sweater!"},
+  {"choices": [
+    {"ka": "კარგი, მომეცი.", "en": "All right, give it to me.", "set": ["sweaters_offered+1", "wearing_sweater"], "then": [
+      {"who": "bebia", "face": "happy", "anim": "talk", "ka": "აი, რა გიხდება! ბაბუაშენი ამით თევზაობდა.", "en": "How it suits you! Your grandfather used to go fishing in it."}]},
+    {"ka": "არ მცივა, ბებო!", "en": "I'm not cold, bebo!", "set": ["sweaters_offered+1", "refused_sweater_twice"], "then": [
+      {"who": "bebia", "face": "sad", "anim": "ask", "ka": "შენ არ გცივა, მაგრამ მე მცივა, რომ გიყურებ!", "en": "You are not cold, but I get cold looking at you!"}]},
+    {"ka": "ხუთი წუთი და მოვდივარ!", "en": "Five minutes and I'm coming!", "set": ["sweaters_offered+1"], "then": [
+      {"who": "bebia", "face": "stern", "anim": "ask", "ka": "ხუთი წუთი ბაბუაშენმაც თქვა ერთხელ. მესამე დღეს მოვიდა.", "en": "Five minutes, your grandfather said once. He came back on the third day."}]}]}
+],
+
+"spring_with_sweater": [
+  {"who": "bebia", "face": "happy", "anim": "talk", "ka": "ყოჩაღ, სვიტრი გაცვია! ახლა ქუდი.", "en": "Good, you have your sweater on! Now a hat."},
+  {"choices": [
+    {"ka": "ბებო, ივლისია!", "en": "Bebo, it's July!", "set": ["sweaters_offered+1"], "then": [
+      {"who": "bebia", "anim": "ask", "ka": "ივლისია, ივლისია… 1978 წელს ივლისში ვიღაც გაცივდა.", "en": "July, July… In 1978 somebody caught a cold in July."}]},
+    {"ka": "ქუდი სახლში დამრჩა.", "en": "I left the hat at home.", "set": ["sweaters_offered+1"], "then": [
+      {"who": "bebia", "face": "warm", "ka": "არაფერია, ხვალამდე ახალს მოგიქსოვ.", "en": "Never mind, I'll knit you a new one by tomorrow."}]}]}
+],
+
+"messages": [
+  {"who": "phone", "if": "refused_food", "ka": "დედა: „ჩახვედი? ბებიამ დამირეკა, არაფერი ჭამა, ცუდად ხომ არ არისო?“", "en": "Mum: \"Did you arrive? Bebia called, she says you ate nothing and asks if you're ill.\""},
+  {"who": "phone", "if": "!refused_food", "ka": "დედა: „ჩახვედი? ბებიამ დამირეკა, ცოტა ჭამაო. ჭამე, რა!“", "en": "Mum: \"Did you arrive? Bebia called, she says you ate too little. Please eat!\""},
+  {"who": "phone", "if": "rumour_wedding", "ka": "დედა: „და რა ქორწილზეა ლაპარაკი?!“", "en": "Mum: \"And what is this about a wedding?!\""},
+  {"who": "phone", "ka": "ნიკა: „რას შვები სოფელში? არ მოიწყინე?“", "en": "Nika: \"How's the village? Bored yet?\""},
+  {"choices": [
+    {"ka": "„აქ თვითმფრინავის რეჟიმია, ოღონდ ბებიით.“", "en": "\"It's airplane mode, but with a grandmother.\""},
+    {"ka": "„ბებია სვიტრით დამდევს.“", "en": "\"My grandmother is chasing me with a sweater.\""},
+    {"ka": "„იცი რა? კარგია აქ.“", "en": "\"You know what? It's good here.\"", "set": ["likes_village"]}]},
+  {"who": "phone", "ka": "შეტყობინება არ გაიგზავნა. ქსელი დაიკარგა.", "en": "Message not sent. Signal lost."}
+],
+
+"bebia_afternoon": [
+  {"who": "bebia", "face": "warm", "anim": "talk", "if": "helped_eteri", "ka": "ეთერიმ დარეკა. ტიროდა. კარგად ტიროდა, არ შეგეშინდეს.", "en": "Eteri called. She was crying. The good kind, don't worry."},
+  {"who": "bebia", "anim": "ask", "ka": "რამე ხომ არ გშია? არა? კარგი, ნახევარ საათში გკითხავ.", "en": "Are you hungry? No? Fine, I'll ask again in half an hour."}
+],
+
+"fetch_late": [
+  {"set": ["late"]},
+  {"who": "bebia", "face": "stern", "anim": "scold", "ka": "უკვე ბნელა! მთელი სოფელი ფეხზე დავაყენე. ციალა ღობეზე აძვრა!", "en": "It's dark already! I had the whole village on its feet. Tsiala climbed the fence!"},
+  {"who": "bebia", "face": "warm", "anim": "ask", "ka": "წამოდი სახლში. ვახშამი ცივდება.", "en": "Come home. Dinner is getting cold."}
+],
+
+"supper": [
+  {"who": "bebia", "face": "warm", "anim": "sit_talk", "ka": "დაჯექი, დაისვენე. ჩაი დაგისხი.", "en": "Sit, rest. I've poured you some tea."},
+  {"who": "bebia", "face": "happy", "anim": "sit_talk", "if": "!late", "ka": "დაბნელებამდე მოხვედი. ბაბუაშენი ორმოცი წელი ვერ ახერხებდა მაგას.", "en": "You came home before dark. Your grandfather couldn't manage that in forty years."},
+  {"who": "bebia", "face": "stern", "anim": "sit_talk", "if": "late", "ka": "ხვალ ზარს ჩამოგკიდებ კისერზე, როგორც ძროხას.", "en": "Tomorrow I'm hanging a bell around your neck, like the cow."},
+  {"who": "bebia", "face": "stern", "anim": "sit_talk", "if": "jar_red", "ka": "ეთერიმ დარეკა. წითელი ტყემალი მიგიტანია! ახლა ჰგონია, რომ ვკვდები.", "en": "Eteri called. You took her the red tkemali! Now she thinks I'm dying."},
+  {"who": "bebia", "face": "happy", "anim": "sit_talk", "if": "helped_eteri", "ka": "ეთერის შვილი დაანახე. ეგ ტყემალზე დიდი საჩუქარია.", "en": "You let Eteri see her son. That is a bigger gift than any tkemali."},
+  {"who": "bebia", "face": "sad", "anim": "sit_talk", "if": "!helped_eteri", "ka": "ეთერი ისევ ვერ ხედავს თავის ბიჭს. ხვალ გაიარე, კარგი? ჩემი ხათრით.", "en": "Eteri still can't see her boy. Drop by tomorrow, will you? For my sake."},
+  {"who": "bebia", "face": "stern", "anim": "sit_talk", "if": "refused_food", "ka": "დილით ლუკმა არ ჩაგიდია პირში. მე არ მავიწყდება. მე არაფერი მავიწყდება.", "en": "You didn't eat a bite today. I don't forget. I never forget."},
+  {"who": "bebia", "face": "sad", "anim": "sit_talk", "if": "refused_khinkali", "ka": "ხინკალი ძაღლს მივეცი. მან შემაქო.", "en": "I gave the khinkali to the dog. He complimented me."},
+  {"who": "bebia", "face": "happy", "anim": "sit_talk", "if": "eats_all", "ka": "სამივე ხინკალი რომ შეჭამე, უკვე ექვს მეზობელს ვუთხარი.", "en": "I've already told six neighbours that you ate all three khinkali."},
+  {"if": "hid_khachapuri", "then": [
+    {"who": "bebia", "face": "curious", "anim": "sit_talk", "ka": "შენს ქურთუკს ვრეცხავდი. ჯიბეში ხაჭაპური იდო.", "en": "I was washing your jacket. There was khachapuri in the pocket."},
+    {"choices": [
+      {"ka": "სუვენირია.", "en": "It's a souvenir.", "then": [
+        {"who": "bebia", "face": "happy", "anim": "sit_talk", "ka": "სუვენირი! ხვალ ექვს სუვენირს გამოგიცხობ.", "en": "A souvenir! Tomorrow I'll bake you six souvenirs."}]},
+      {"ka": "მაპატიე, ბებო.", "en": "I'm sorry, bebo.", "then": [
+        {"who": "bebia", "face": "warm", "anim": "sit_talk", "ka": "რა საპატიებელია. მეც ასე ვუმალავდი დედაჩემს.", "en": "Nothing to forgive. I used to hide food from my mother the same way."}]}]}]},
+  {"if": "rumour_wedding", "then": [
+    {"who": "bebia", "face": "shocked", "anim": "sit_talk", "ka": "და ნოდარიმ მითხრა, აგვისტოში ქორწილიაო, სამასი კაცი! მე როდის აპირებდი თქმას?!", "en": "And Nodari tells me there's a wedding in August, three hundred guests! When were you planning to tell me?!"},
+    {"choices": [
+      {"ka": "ვიხუმრე, ბებო!", "en": "It was a joke, bebo!", "then": [
+        {"who": "bebia", "face": "stern", "anim": "sit_talk", "ka": "იხუმრა! მე უკვე გოჭი შევუკვეთე.", "en": "A joke! I have already ordered the piglet."}]},
+      {"ka": "შენ პირველი უნდა გცოდნოდა…", "en": "You should have been the first to know…", "then": [
+        {"who": "bebia", "face": "happy", "anim": "sit_talk", "ka": "პირველი მაინც ციალამ გაიგო. ყოველთვის ასეა.", "en": "Tsiala was first anyway. She always is."}]}]}]},
+  {"who": "bebia", "face": "warm", "anim": "sit", "ka": "იცი, ზამთარში ეს სახლი ძალიან ჩუმია.", "en": "You know, in winter this house is very quiet."},
+  {"who": "bebia", "face": "happy", "anim": "sit_talk", "ka": "კარგია, რომ ჩამოხვედი.", "en": "It's good that you came."},
+  {"choices": [
+    {"ka": "მეც მიხარია, ბებო.", "en": "I'm glad too, bebo.", "set": ["warm_ending"]},
+    {"ka": "ხაჭაპურისთვის ჩამოვედი.", "en": "I came for the khachapuri.", "then": [
+      {"who": "bebia", "face": "happy", "anim": "sit_talk", "ka": "ვიცი. ამიტომაც გამოვაცხვე.", "en": "I know. That's why I baked it."}]}]},
+  {"who": "bebia", "face": "warm", "anim": "sit_talk", "ka": "ახლა დაიძინე. საბანი საწოლზე გიდევს. ორი. კარგი, სამი.", "en": "Now off to bed. There's a blanket on it. Two. All right, three."}
+],
+
+"goodnight": [
+  {"who": "me", "ka": "სამი საბანი, ივლისში. ფანჯრიდან ჭრიჭინების ხმა ისმის…", "en": "Three blankets, in July. Crickets outside the window…"},
+  {"who": "bebia", "ka": "შვილო! გძინავს? …ხვალ ექვსზე ვდგებით. კარტოფილი თავისით არ ამოვა!", "en": "Child! Are you asleep? …We're getting up at six tomorrow. The potatoes won't dig themselves!"},
+  {"who": "me", "ka": "…", "en": "…"}
+]
+},
+
+"barks": {
+"bebia_sees_you": [
+  {"who": "bebia", "ka": "ვაიმე, ჩამოვიდა! ჩემი ბავშვი ჩამოვიდა!", "en": "Vaime, you're here! My child is here!"}],
+"bebia_come_eat": [
+  {"who": "bebia", "ka": "სად დადიხარ, შვილო? ხაჭაპური ცივდება!", "en": "Where are you wandering, child? The khachapuri is getting cold!"},
+  {"who": "bebia", "ka": "ჯერ ჭამე, მერე ათვალიერე!", "en": "Eat first, look around later!"},
+  {"who": "bebia", "ka": "მეორედ აღარ გავაცხელებ! …კარგი, გავაცხელებ.", "en": "I'm not heating it up again! …All right, I am."}],
+"bebia_watching_you_eat": [
+  {"who": "bebia", "ka": "ნელა ჭამე. …ასე ნელაც არა!", "en": "Eat slowly. …Not that slowly!"},
+  {"who": "bebia", "ka": "პური მოაყოლე.", "en": "Have some bread with it."}],
+"bebia_glance": [
+  {"who": "bebia", "ka": "ჭამ?", "en": "Are you eating?"}],
+"bebia_come_unpack": [
+  {"who": "bebia", "ka": "ჩანთა საძინებელშია, შვილო!", "en": "Your bag is in the bedroom, child!"}],
+"bebia_take_jar": [
+  {"who": "bebia", "ka": "მწვანე! მწვანე ქილა!", "en": "Green! The green jar!"}],
+"bebia_shout_spring": [
+  {"who": "bebia", "ka": "შვილოოო! სვიტრი!", "en": "Chiiild! Your sweater!"}],
+"bebia_shout_evening": [
+  {"who": "bebia", "ka": "შვილო, სახლში! ბნელდება!", "en": "Child, come home! It's getting dark!"},
+  {"who": "bebia", "ka": "ვახშამი მაგიდაზეა! ციალა, ხომ არ გინახავს?!", "en": "Dinner is on the table! Tsiala, have you seen the child?!"}],
+"tsiala_call": [
+  {"who": "tsiala", "ka": "უი, ვინ მოდის! მოდი, მოდი, ახლოს მოდი!", "en": "Oh, who is this! Come, come closer!"}],
+"tsiala_ignored": [
+  {"who": "tsiala", "ka": "ეჰ, ახალგაზრდობა… ამასაც ჩავიწერ.", "en": "Ah, the youth of today… I'll remember this."}],
+"tsiala_idle": [
+  {"who": "tsiala", "if": "wearing_sweater", "ka": "სვიტრი? ივლისში? ბებიაშენის ხელია.", "en": "A sweater? In July? That's your grandmother's work."},
+  {"who": "tsiala", "ka": "მე არ გიყურებ, შვილო. გზას ვუყურებ.", "en": "I'm not watching you, dear. I'm watching the road."}],
+"nodari_idle": [
+  {"who": "nodari", "ka": "იცი, რა მოხდა ზემო უბანში? …მერე მოგიყვები.", "en": "Do you know what happened in the upper village? …I'll tell you later."}]
+}
+}

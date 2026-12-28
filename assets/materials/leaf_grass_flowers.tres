@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_g52qf"]
+[ext_resource type="Texture2D" path="res://assets/foliage/grass_flowers.png" id="2_v5oj0"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_g52qf")
+shader_parameter/albedo_tex = ExtResource("2_v5oj0")
+shader_parameter/tint = Color(0.98, 1, 0.72, 1)
+shader_parameter/brightness = 0.85
+shader_parameter/cutoff = null
+shader_parameter/sway = 0.06
+shader_parameter/sway_height = 0.6
+shader_parameter/glow_through = null
+shader_parameter/ground_shade = 0.55
+shader_parameter/tex_size = null

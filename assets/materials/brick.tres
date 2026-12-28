@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/stone.jpg" id="1_1eubl"]
+[ext_resource type="Texture2D" path="res://assets/textures/stone_n.jpg" id="2_43o2f"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.85, 0.5, 0.38, 1)
+albedo_texture = ExtResource("1_1eubl")
+metallic_specular = 0.3
+roughness = 0.9
+normal_enabled = true
+normal_texture = ExtResource("2_43o2f")
+uv1_scale = Vector3(0.9, 0.9, 0.9)
+texture_filter = 5
